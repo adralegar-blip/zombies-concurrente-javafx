@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Text?>
+
+<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.trabajo.HelloController">
+
+    <AnchorPane prefHeight="523.0" prefWidth="1286.0" xmlns:fx="http://javafx.com/fxml">
+        <HBox spacing="20" AnchorPane.leftAnchor="10" AnchorPane.topAnchor="10">
+
+            <!-- Refugio -->
+            <VBox alignment="TOP_CENTER" spacing="10" style="-fx-border-color: darkblue; -fx-border-width: 2;">
+                <Label style="-fx-font-weight: bold; -fx-font-size: 18;" text="REFUGIO" />
+
+                <VBox spacing="10" style="-fx-background-color: lightgray; -fx-padding: 10;">
+                    <Label style="-fx-font-weight: bold;" text="DESCANSO" />
+               <ScrollPane prefHeight="44.0" prefWidth="200.0">
+                  <content>
+                     <StackPane prefHeight="39.0" prefWidth="200.0">
+                        <children>
+                           <Text fx:id="descansoText" strokeType="OUTSIDE" strokeWidth="0.0" />
+                        </children>
+                     </StackPane>
+                  </content>
+               </ScrollPane>
+                </VBox>
+
+                <VBox spacing="10" style="-fx-background-color: lightgray; -fx-padding: 10;">
+                    <Label style="-fx-font-weight: bold;" text="COMEDOR" />
+
+                    <HBox spacing="5">
+                        <Label text="Suministro de Comida:" />
+                  <Text fx:id="comidaTxt" strokeType="OUTSIDE" strokeWidth="0.0" />
+
+                    </HBox>
+                    <VBox spacing="10" style="-fx-background-color: lightgray; -fx-padding: 10;">
+                        <Label style="-fx-font-weight: bold;" text="Cola Comedor" />
+                        <ScrollPane prefHeight="51.0" prefWidth="200.0">
+                            <content>
+                                <StackPane prefHeight="39.0" prefWidth="200.0">
+                                    <children>
+                                        <Text fx:id="comedorText" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                    </children>
+                                </StackPane>
+                            </content>
+                        </ScrollPane>
+                    </VBox>
+                </VBox>
+
+                <VBox prefHeight="63.0" prefWidth="151.0" spacing="10" style="-fx-background-color: lightgray; -fx-padding: 10;">
+                    <Label style="-fx-font-weight: bold;" text="ZONA COMUN" />
+               <ScrollPane prefHeight="54.0" prefWidth="200.0">
+                  <content>
+                     <StackPane prefHeight="23.0" prefWidth="200.0">
+                        <children>
+                           <Text fx:id="zonaComunText" strokeType="OUTSIDE" strokeWidth="0.0" />
+                        </children>
+                     </StackPane>
+                  </content>
+               </ScrollPane>
+                </VBox>
+            </VBox>
+
+            <!-- Túneles -->
+            <VBox alignment="TOP_CENTER" spacing="10" style="-fx-border-color: darkblue; -fx-border-width: 2;">
+                <Label style="-fx-font-weight: bold; -fx-font-size: 18;" text="TÚNELES" />
+                <!-- Zona amarilla para los túneles -->
+                <VBox style="-fx-background-color: lightyellow; -fx-padding: 10;">
+                    <!-- Túnel 0 -->
+                    <HBox spacing="10">
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="84.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="Tunel1Izquierda" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="80.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="Tunel1Centro" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="82.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="Tunel1Derecha" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                    </HBox>
+
+                    <!-- Túnel 1 -->
+                    <HBox spacing="10">
+                  <AnchorPane prefHeight="9.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="80.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="Tunel2Izquierda" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="81.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="Tunel2Centro" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="84.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="Tunel2Derecha" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                    </HBox>
+
+                    <!-- Túnel 2 -->
+                    <HBox spacing="10">
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                              <Rectangle fill="white" height="80" stroke="black" width="200" />
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="83.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="Tunel3Izquierda" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="80.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="Tunel3Centro" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="82.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="Tunel3Derecha" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                    </HBox>
+
+                    <!-- Túnel 3 -->
+                    <HBox spacing="10">
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="82.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="Tunel4Izquierda" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                              <Rectangle fill="white" height="80" stroke="black" width="200" />
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="80.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="Tunel4Centro" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="81.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="Tunel4Derecha" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                    </HBox>
+                </VBox>
+            </VBox>
+
+            <!-- Zona de riesgo -->
+            <VBox alignment="TOP_CENTER" spacing="10" style="-fx-border-color: darkblue; -fx-border-width: 2;">
+                <Label style="-fx-font-weight: bold; -fx-font-size: 18;" text="ZONA DE RIESGO" />
+                <!-- Zona marrón claro para la zona de riesgo -->
+                <VBox style="-fx-background-color: sandybrown; -fx-padding: 10;">
+                    <!-- Zona 0 -->
+                    <HBox spacing="10">
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="81.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="ZonadeRiesgo1H" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="82.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="80.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="ZonadeRiesgo1Z" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                    </HBox>
+
+                    <!-- Zona 1 -->
+                    <HBox spacing="10">
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                              <Rectangle fill="white" height="80" stroke="black" width="200" />
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="82.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="ZonadeRiesgo2H" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="82.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="96.0" prefWidth="201.0">
+                                 <children>
+                                    <Text fx:id="ZonadeRiesgo2Z" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                    </HBox>
+
+                    <!-- Zona 2 -->
+                    <HBox spacing="10">
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="81.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="81.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="ZonadeRiesgo3H" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="82.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="90.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="ZonadeRiesgo3Z" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                    </HBox>
+
+                    <!-- Zona 3 -->
+                    <HBox spacing="10">
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                        <ScrollPane prefHeight="82.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="82.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="ZonadeRiesgo4H" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane prefHeight="0.0" prefWidth="200.0">
+                     <children>
+                              <Rectangle fill="white" height="80" stroke="black" width="200" />
+                        <ScrollPane prefHeight="82.0" prefWidth="200.0">
+                           <content>
+                              <StackPane prefHeight="82.0" prefWidth="200.0">
+                                 <children>
+                                    <Text fx:id="ZonadeRiesgo4Z" strokeType="OUTSIDE" strokeWidth="0.0" />
+                                 </children>
+                              </StackPane>
+                           </content>
+                        </ScrollPane>
+                     </children>
+                  </AnchorPane>
+                    </HBox>
+                </VBox>
+            </VBox>
+
+        </HBox>
+      <Button fx:id="esperar" layoutX="476.0" layoutY="439.0" mnemonicParsing="false" onAction="#pausarJuego" text="Pausar" />
+      <Button fx:id="reanudar" layoutX="648.0" layoutY="439.0" mnemonicParsing="false" onAction="#reanudarJuego" text="Reanudar" />
+    </AnchorPane>
+</VBox>

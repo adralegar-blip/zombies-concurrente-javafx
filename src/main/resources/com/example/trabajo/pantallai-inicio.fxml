@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+
+
+<StackPane fx:id="stack"
+           xmlns="http://javafx.com/javafx/23.0.1"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.example.trabajo.PantallainicioController"
+           prefWidth="700" prefHeight="400">
+
+   <ImageView preserveRatio="false"
+              fitWidth="${stack.width}"
+              fitHeight="${stack.height}">
+      <image>
+         <Image url="@FondoTrabajo.png" />
+      </image>
+   </ImageView>
+
+   <!-- Contenedor central con el botón -->
+   <VBox alignment="CENTER" spacing="20">
+      <Label text="!!QUE COMIENCE EL APOCALIPSIS¡¡"
+             style="-fx-font-size: 32px; -fx-text-fill: white; -fx-font-weight: bold;" />
+      <Button fx:id="nuevaPartida"
+              text="Nueva Partida"
+              onAction="#nuevaPartidaClick"
+              minWidth="150"
+              style="-fx-font-size: 16px; -fx-background-color: #8A4B30; -fx-text-fill: white; -fx-background-radius: 90;" />
+   </VBox>
+</StackPane>
+

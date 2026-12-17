@@ -1,0 +1,112 @@
+@startuml
+' Interfaces
+interface MonitorRemoto {
+    +int getNumHumanosRefugio()
+    +List<Integer> getNumHumanosPorTunel()
+    +List<Integer> getNumHumanosZonasRiesgo()
+    +List<Integer> getNumZombisZonasRiesgo()
+    +List<String> getRankingZombis()
+    +void pausar()
+    +void reanudar()  
+}
+
+' Clases principales
+class Juego {
+    -ListaHilos zonaComun
+    -ListaHilos zonaDescanso
+    -ListaHilos comedor
+    -Text textoComida
+    -ArrayList<zonaRiesgo> en_zona_riesgo
+    -ArrayList<ListaHilos> zona_riesgoZ
+    -ArrayList<Tunel> tuneles
+    +void pausar()
+    +void reanudar()
+    +void comer(Humano)
+}
+
+class Humano extends Thread {
+    -Juego juego
+    -int id
+    -boolean vivo
+    -String nombre
+    +void zombificado(int zona, Zombi)
+}
+
+class Zombi extends Thread {
+    -Juego juego
+    -int id
+    -int num_muertes
+    +void asesinato(Humano, int)
+}
+
+class zonaRiesgo {
+    -ListaHilos humanos
+    -ArrayList<Humano> humanosDisp
+    +Humano getHumano()
+    +void meterHumano(Humano)
+    +void quitarHumano(Humano)
+}
+
+class ListaHilos {
+    -ArrayList<Thread> hilos
+    +void meter(Thread)
+    +void remove(Thread)
+}
+
+class Tunel {
+    -int id
+    +void entrarDesdeRefugio(Humano)
+    +void salirHaciaZonaRiesgo(Humano)
+}
+
+class MonitorRemotoImpl implements MonitorRemoto {
+    -Juego juego
+}
+
+class ClienteMonitor {
+    -MonitorRemoto monitor
+}
+
+class ServidorRMI {
+    +static void iniciar(Juego juego)
+}
+
+class HelloController {
+    -Juego juego
+    +Juego getJuego()
+}
+
+class HelloApplication extends Application {
+    +void start(Stage)
+}
+
+class PantallainicioController {
+    -Button nuevaPartida
+    +void nuevaPartidaClick()
+}
+
+class Config_log {
+    -static Logger log
+    +static Logger getLogger()
+}
+
+' Relaciones
+MonitorRemotoImpl --> Juego
+ClienteMonitor --> MonitorRemoto
+ServidorRMI --> MonitorRemotoImpl
+HelloController --> Juego
+PantallainicioController --> HelloController
+PantallainicioController --> ServidorRMI
+HelloApplication --> HelloController
+Humano --> Juego
+Zombi --> Juego
+Juego --> ListaHilos
+Juego --> zonaRiesgo
+Juego --> Tunel
+zonaRiesgo --> ListaHilos
+Config_log --> Logger
+Humano --> Config_log
+Zombi --> Config_log
+Juego --> Config_log
+
+@enduml
